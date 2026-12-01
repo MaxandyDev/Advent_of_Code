@@ -1,0 +1,72 @@
+# Build-Ergebnisse (rekursiv für alle Projekte)
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Cache
+*.cache
+*.opendb
+*.VC.db
+
+# Build-Dateien
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.meta
+*.obj
+*.o
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Test-Ergebnisse
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Coverage
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# JetBrains Rider / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Publish-Ausgaben
+publish/
+[Pp]ublish/
+
+# Azure / Deployment
+*.publishsettings
+*.azurePubxml
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+Desktop.ini
