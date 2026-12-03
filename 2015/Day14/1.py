@@ -35,3 +35,28 @@ for line in lines:
     
 for r in reindeers:
     print(f"{r.name}: {r.distance_after(2503)}")
+
+
+def get_leading_reindeers(time):
+    max_distance = 0
+    leaders = []
+    for r in reindeers:
+        dist = r.distance_after(time)
+        if dist > max_distance:
+            max_distance = dist
+            leaders = [r]
+        elif dist == max_distance:
+            leaders.append(r)
+    return leaders
+
+race: dict[str, int] = {}
+for r in reindeers:
+    race[r.name] = 0
+
+for t in range(1, 2504):
+    leaders = get_leading_reindeers(t)
+    for r in leaders:
+        race[r.name] += 1
+
+print(race)
+print(max(race.values()))
