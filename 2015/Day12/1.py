@@ -12,4 +12,17 @@ def sum_numbers(obj):
         return sum(sum_numbers(v) for v in obj.values())
     return 0
 
+
+def sum_numbers_excluding_red(obj):
+    if isinstance(obj, int):
+        return obj
+    elif isinstance(obj, list):
+        return sum(sum_numbers_excluding_red(x) for x in obj)
+    elif isinstance(obj, dict):
+        if "red" in obj.values():
+            return 0
+        return sum(sum_numbers_excluding_red(v) for v in obj.values())
+    return 0
+
 print(sum_numbers(data))
+print(sum_numbers_excluding_red(data))
