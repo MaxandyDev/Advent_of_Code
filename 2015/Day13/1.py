@@ -43,3 +43,13 @@ from itertools import permutations
 people = list(happiness_map.map.keys())
 max_happiness = max(calculate_total_happiness(arrangement, happiness_map) for arrangement in permutations(people))
 print(max_happiness)
+
+def add_self_to_happiness_map(happiness_map):
+    for person in list(happiness_map.map.keys()):
+        happiness_map.add_relation(person, "self", 0)
+        happiness_map.add_relation("self", person, 0)
+
+add_self_to_happiness_map(happiness_map)
+people = list(happiness_map.map.keys())
+max_happiness = max(calculate_total_happiness(arrangement, happiness_map) for arrangement in permutations(people))
+print(max_happiness)
