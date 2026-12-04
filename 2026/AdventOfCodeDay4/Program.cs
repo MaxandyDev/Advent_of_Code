@@ -2,7 +2,7 @@
 
 string inp = "D:\\coding\\Advent_of_Code\\2026\\AdventOfCodeDay4\\input.txt";
 string inpTest = "D:\\coding\\Advent_of_Code\\2026\\AdventOfCodeDay4\\test.txt";
-string inpTest2 = "D:\\coding\\Advent_of_Code\\2026\\AdventOfCodeDay4\\inputTest2.txt";
+string inpTest2 = "D:\\coding\\Advent_of_Code\\2026\\AdventOfCodeDay4\\test2.txt";
 
 // Farben: Rot, Orange, Gelb, Grün, Blau, Violett
 //  rgbrgbrgbr  --> rgb         --> 3 Befehle
@@ -67,6 +67,18 @@ int FindShortestPatternLength(string line)
 }
 
 
+void Task2()
+{
+    var f = File.ReadAllLines(inp);
+    string code = String.Empty;
+    foreach (var line in f)
+    {
+        code += line.Trim();
+    }
+
+    Console.WriteLine(FindShortestPatternLength(code));
+}
 
 
 Task1();
+Task2();
